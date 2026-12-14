@@ -9,18 +9,18 @@
     let
       # Pinned to an immutable dated autobuild release (NOT the rolling "latest"
       # tag, whose tarball changes and breaks the hash). Run ./update.sh to bump.
-      release = "autobuild-2026-12-06-12-40";
-      rev = "ffmpeg-N-129609-g8538c65284"; # filename stem for this release
+      release = "autobuild-2026-12-13-12-49";
+      rev = "ffmpeg-N-129944-ge061d2c014"; # filename stem for this release
 
       # variant -> system -> hash. Managed by update.sh.
       hashes = {
         gpl = {
-          x86_64-linux = "sha256-35YRUD8WAlzeX6yl3SYvp+iXV3VpJdULoqWYDv5c5jk=";
-          aarch64-linux = "sha256-gmBJlhMEvrWrYe5Rs2L43PcuqeeDuB78wFH6gzCm7XA=";
+          x86_64-linux = "sha256-0zbAZZdCswtWphhleRoxoeWpVgiVVlFvFt+V2Rlrexg=";
+          aarch64-linux = "sha256-PqhDhQ98V97jrEXlTHKQ1nU1qyicMJZWbwkR+Fy5TaU=";
         };
         lgpl = {
-          x86_64-linux = "sha256-cONw+7zX+W0pB8cd8pixX2fbRS8WbcshLkBUb1tU5xY=";
-          aarch64-linux = "sha256-hT8gvbitRwMkg+sqgF61IxvDLFXt4T/IRL8wgGsIh6I=";
+          x86_64-linux = "sha256-3pVqMDrqmTpNyGNgDCrJGMO93ZySHW97AIFCAR8fXVc=";
+          aarch64-linux = "sha256-edF21L6vU/8smL6+FqB1m4Ez+M+PWycTbMV589FEIIA=";
         };
       };
 
